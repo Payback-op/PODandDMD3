@@ -1,0 +1,15 @@
+# Ignore datasets
+*.csv
+*.h5
+*.mat
+*.npy
+*.npz
+*.xlsx
+*.zip
+*.tar
+*.gz
+
+# Ignore other temporary files
+.DS_Store
+__pycache__/
+*.log
